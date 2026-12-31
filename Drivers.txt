@@ -1,12 +1,12 @@
-Jochen, Dorf, 1960, Germany
-Jens, Nielsen, 1963, Denmark
-Addy, Roeder, 1966, Germany
-Carlos, Souza, 1968, Spain
-James, Gardner, 1964, Australia
-Tomasz, Sinsky, 1967, Poland
-Johann, Kling, 1957, Germany
-Bjorn, Tronborg, 1966, Sweden
-David, Malcolm, 1958, United Kingdom
+Jochen,Dorf,DOR,11-12-1960,Germany
+Jens,Nielsen,NIE,15-07-1963,Denmark
+Addy, Roeder, 14-02-1966, Germany
+Carlos, Souza, 26-06-1968, Spain
+James, Gardner, 01-01-1964, Australia
+Tomasz, Sinsky, 15-09-1967, Poland
+Johann, Kling, 06-09-1957, Germany
+Bjorn, Tronborg, 21-11-1966, Sweden
+David, Malcolm, 20-05-1958, United Kingdom
 Duncan, McKay, 1961, United Kingdom
 Rene, Elise, 1968, France
 Sylvio, Figaro, 1969, Italy
